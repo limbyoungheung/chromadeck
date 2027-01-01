@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChromaDeck — Free Color Palette &amp; Gradient Generator</title>
+  <meta name="description" content="Generate 5-color palettes with harmony rules, lock colors, copy HEX/RGB/HSL, test WCAG contrast and color blindness, and build CSS gradients free.">
+  <meta name="keywords" content="color palette generator, css gradient generator, hex color picker, wcag contrast checker, color blindness simulator, free design tools">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://limbyoungheung.github.io/chromadeck/">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="google-adsense-account" content="ca-pub-8891008381559704">
+  <meta property="og:site_name" content="ChromaDeck">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ChromaDeck — Free Color Palette &amp; Gradient Generator">
+  <meta property="og:description" content="Generate 5-color palettes with harmony rules, lock colors, copy HEX/RGB/HSL, test WCAG contrast and color blindness, and build CSS gradients free.">
+  <meta property="og:url" content="https://limbyoungheung.github.io/chromadeck/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ChromaDeck — Free Color Palette &amp; Gradient Generator">
+  <meta name="twitter:description" content="Generate 5-color palettes with harmony rules, lock colors, copy HEX/RGB/HSL, test WCAG contrast and color blindness, and build CSS gradients free.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23ff5ca8%27%2F%3E%3Cstop%20offset%3D%27.5%27%20stop-color%3D%27%237c6cff%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%2322d3ee%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2732%27%20r%3D%2713%27%20fill%3D%27none%27%20stroke%3D%27%23ffffff%27%20stroke-width%3D%276%27%20stroke-dasharray%3D%2722%2014%27%2F%3E%3C%2Fsvg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>(function(){try{var t=localStorage.getItem('chromadeck-theme');if(t!=='light'&&t!=='dark'){t='dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ChromaDeck", "url": "https://limbyoungheung.github.io/chromadeck/", "description": "Generate 5-color palettes with harmony rules, lock colors, copy HEX/RGB/HSL, test WCAG contrast and color blindness, and build CSS gradients — free, in your browser.", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "BH Studio", "url": "https://limbyoungheung.github.io/chromadeck/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ChromaDeck — Free Color Palette Generator", "url": "https://limbyoungheung.github.io/chromadeck/", "description": "Generate 5-color palettes with harmony rules, lock colors, copy HEX/RGB/HSL, test WCAG contrast and color blindness, and build CSS gradients free.", "applicationCategory": "DesignApplication", "operatingSystem": "Any (runs in a modern web browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BH Studio", "url": "https://limbyoungheung.github.io/chromadeck/"}, "inLanguage": "en", "featureList": ["Press Space or click Generate to roll a new five-color palette.", "Choose a harmony mode: Random, Analogous, Complementary, Triadic, Split-Complementary or Monochrome.", "Lock any swatch so it stays fixed while the rest of the palette changes.", "Copy each color as HEX, RGB or HSL with one click.", "Share a palette through its URL fragment and export CSS variables or JSON.", "Check all 25 color pairs in the WCAG contrast matrix and preview four kinds of color blindness."]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is ChromaDeck really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The palette generator, contrast checker, color blindness simulator and gradient builder are free to use with no account, no trial and no watermark on anything you download. The site is designed to be supported by unobtrusive display advertising."}}, {"@type": "Question", "name": "Do I need to sign up?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no login, email address or password anywhere on the site. Every color you generate is processed by JavaScript inside your own browser tab."}}, {"@type": "Question", "name": "How do I generate a new palette?", "acceptedAnswer": {"@type": "Answer", "text": "Press the Space bar anywhere on the generator page or click Generate. Pick a harmony mode first — Analogous, Complementary, Triadic, Split-Complementary or Monochrome — to steer how the five colors relate to each other."}}, {"@type": "Question", "name": "What do the harmony modes do?", "acceptedAnswer": {"@type": "Answer", "text": "Analogous picks hues next to each other on the color wheel. Complementary pairs a hue with its opposite. Triadic uses three hues spaced 120° apart. Split-Complementary combines one hue with the two neighbors of its opposite. Monochrome keeps a single hue and varies lightness and saturation."}}, {"@type": "Question", "name": "What happens when I lock a color?", "acceptedAnswer": {"@type": "Answer", "text": "A locked color stays exactly as it is when you generate again. Lock the ones you like and keep pressing Space until the rest of the palette fits them. Lock as many colors as you want — even four."}}, {"@type": "Question", "name": "How do I share a palette with someone?", "acceptedAnswer": {"@type": "Answer", "text": "Click Copy share link. The five colors and the harmony mode are encoded in the part of the URL after the # symbol, for example #p=F2646A-...&m=analogous. Whoever opens the link sees the exact same palette. Nothing is uploaded to a server."}}, {"@type": "Question", "name": "What does the WCAG contrast matrix show?", "acceptedAnswer": {"@type": "Answer", "text": "Every pair of the five colors, with the contrast ratio between them. AAA means 7:1 or higher, AA means 4.5:1 or higher, AA Large (big text and UI shapes) means 3:1 or higher. Ratios follow the WCAG 2.x relative-luminance formula."}}, {"@type": "Question", "name": "How accurate is the color blindness simulator?", "acceptedAnswer": {"@type": "Answer", "text": "It applies published protanopia, deuteranopia and tritanopia matrices, plus a grayscale view for monochromatopsia, to the five swatches so you can see roughly how the palette may look. It is an approximation for design checks, not a medical or certified accessibility test."}}, {"@type": "Question", "name": "Can I use the palettes and gradients commercially?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Color values and CSS code are not something you need permission to use. Use anything you generate here in personal, client or commercial projects without attribution."}}, {"@type": "Question", "name": "Does ChromaDeck work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Once a page has loaded, everything — generation, contrast math, gradient preview and the 4K PNG export — runs without a network connection."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "ChromaDeck free color tools", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Color Palette Generator", "url": "https://limbyoungheung.github.io/chromadeck/"}, {"@type": "ListItem", "position": 2, "name": "CSS Gradient Builder", "url": "https://limbyoungheung.github.io/chromadeck/gradient/"}, {"@type": "ListItem", "position": 3, "name": "Curated Color Palettes", "url": "https://limbyoungheung.github.io/chromadeck/palettes/"}]}</script>
+</head>
+<body data-page="index">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="ChromaDeck home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">Chroma<span>Deck</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Palette</a>
+      <a href="gradient/index.html">Gradient</a>
+      <a href="palettes/index.html">Palettes</a>
+      <a href="about/index.html" class="nav-opt">About</a>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch color theme" title="Switch color theme">☀️</button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <section class="hero">
+    <div class="eyebrow">🎨 Free color palette generator · no sign-up</div>
+    <h1>ChromaDeck — <span class="grad-text">palettes that click</span>, in one keystroke.</h1>
+    <p class="lead">Press <kbd>Space</kbd> to roll five colors, lock the ones you love and copy HEX, RGB or HSL with a single click. Check WCAG contrast, preview color blindness, then export CSS variables, JSON or a share link — 100% in your browser.</p>
+    <div class="badges">
+      <span class="pill">🔒 100% local — nothing is uploaded</span>
+      <span class="badge">␣ Space = generate</span>
+      <span class="badge">🚫 No sign-up</span>
+      <span class="badge">💸 Free forever</span>
+    </div>
+  </section>
+
+  <section class="app-card" id="generator" aria-label="Palette generator">
+    <div class="toolbar" role="toolbar" aria-label="Palette actions">
+      <button type="button" id="btnGenerate" class="btn primary big">✨ Generate <kbd>Space</kbd></button>
+      <div class="mode-field">
+        <label for="harmonyMode">Harmony</label>
+        <select id="harmonyMode" class="select" aria-describedby="modeHint">
+          <option value="random">Random</option>
+          <option value="analogous">Analogous</option>
+          <option value="complementary">Complementary</option>
+          <option value="triadic">Triadic</option>
+          <option value="split-complementary">Split-Complementary</option>
+          <option value="monochrome">Monochrome</option>
+        </select>
+      </div>
+      <span class="toolbar-spacer"></span>
+      <button type="button" id="btnShare" class="btn" title="Copy a link that restores this exact palette">🔗 Copy share link</button>
+      <button type="button" id="btnExportCss" class="btn" title="Download CSS custom properties">Export CSS</button>
+      <button type="button" id="btnExportJson" class="btn" title="Download the palette as JSON">Export JSON</button>
+    </div>
+    <p class="mode-hint" id="modeHint">Five independent colors — a fresh surprise every time.</p>
+
+    <div class="palette-strip" id="paletteStrip" role="list" aria-label="Generated five-color palette"></div>
+
+    <div class="cvd-bar">
+      <span class="cvd-label" id="cvdLabel">Color vision preview</span>
+      <div class="seg" id="cvdSeg" role="radiogroup" aria-labelledby="cvdLabel">
+        <button type="button" role="radio" aria-checked="true" data-cvd="normal">Normal</button>
+        <button type="button" role="radio" aria-checked="false" data-cvd="protanopia">Protanopia</button>
+        <button type="button" role="radio" aria-checked="false" data-cvd="deuteranopia">Deuteranopia</button>
+        <button type="button" role="radio" aria-checked="false" data-cvd="tritanopia">Tritanopia</button>
+        <button type="button" role="radio" aria-checked="false" data-cvd="achromatopsia">Achromatopsia</button>
+      </div>
+      <span class="cvd-note" id="cvdNote" hidden>Approximate simulation — hex values are unchanged.</span>
+    </div>
+  </section>
+
+  <section class="panel" id="contrastSection" aria-labelledby="contrastTitle">
+    <div class="panel-head">
+      <div>
+        <h2 id="contrastTitle">WCAG contrast matrix</h2>
+        <p>The contrast ratio for every pair of colors in the current palette — rows over columns. Click any cell to copy the pair as text.</p>
+      </div>
+      <div class="legend" aria-label="Contrast legend">
+        <span class="lvl aaa">AAA ≥ 7:1</span>
+        <span class="lvl aa">AA ≥ 4.5:1</span>
+        <span class="lvl large">AA Large ≥ 3:1</span>
+        <span class="lvl fail">Fail &lt; 3:1</span>
+      </div>
+    </div>
+    <div class="matrix-wrap">
+      <table class="contrast-matrix" id="contrastMatrix" aria-label="WCAG contrast ratio matrix"></table>
+    </div>
+    <p class="matrix-note">Ratios use the WCAG 2.x relative-luminance formula. AA (4.5:1) is the usual target for body text; AA Large (3:1) applies to text 24px or larger (or 18.66px bold) and to meaningful UI shapes.</p>
+  </section>
+
+  <section class="section" aria-labelledby="howTitle">
+    <div class="section-head">
+      <h2 id="howTitle">How to build a palette in three steps</h2>
+      <p>No account, no tutorial video — the whole workflow fits in a few keyboard presses.</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <span class="step-num">1</span>
+        <h3>Roll colors with Space</h3>
+        <p>Hit <kbd>Space</kbd> or click Generate to get five fresh colors. Choose a harmony mode first if you want them to follow a color-wheel rule.</p>
+      </article>
+      <article class="step">
+        <span class="step-num">2</span>
+        <h3>Lock what works, keep rolling</h3>
+        <p>Press the padlock on any swatch to freeze that color. Lock up to four colors and keep generating around the one you want to keep.</p>
+      </article>
+      <article class="step">
+        <span class="step-num">3</span>
+        <h3>Check, copy, export</h3>
+        <p>Scan the contrast matrix, preview color blindness, then copy HEX/RGB/HSL, share the URL or export CSS variables and JSON.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="modesTitle">
+    <div class="section-head">
+      <h2 id="modesTitle">Six harmony modes, explained</h2>
+      <p>Each mode picks hues from a rule on the color wheel, then varies lightness and saturation so the five colors work as a set.</p>
+    </div>
+    <div class="mode-grid">
+      <article class="mode-card">
+        <h3>Random <code>random</code></h3>
+        <p>Five independent colors with balanced saturation and lightness. Great for exploring, or when you want a surprise.</p>
+      </article>
+      <article class="mode-card">
+        <h3>Analogous <code>analogous</code></h3>
+        <p>Hues that sit next to each other on the color wheel — calm, cohesive and natural. A safe pick for landing pages and branding.</p>
+      </article>
+      <article class="mode-card">
+        <h3>Complementary <code>complementary</code></h3>
+        <p>A hue paired with its opposite. Strong contrast that makes buttons and calls to action stand out.</p>
+      </article>
+      <article class="mode-card">
+        <h3>Triadic <code>triadic</code></h3>
+        <p>Three hues spaced 120° apart. Vivid and balanced — ideal when you need several equally strong accents.</p>
+      </article>
+      <article class="mode-card">
+        <h3>Split-Complementary <code>split-complementary</code></h3>
+        <p>One hue plus the two neighbors of its opposite. Bold like a complement, but friendlier and easier to balance.</p>
+      </article>
+      <article class="mode-card">
+        <h3>Monochrome <code>monochrome</code></h3>
+        <p>One hue from dark to light. Clean, minimal and timeless — perfect for dashboards, docs and long-form reading.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="featuresTitle">
+    <div class="section-head">
+      <h2 id="featuresTitle">Everything a designer bookmarks</h2>
+      <p>Small details that save time every day — and none of them need a login.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature">
+        <span class="f-ico" aria-hidden="true">⌨️</span>
+        <h3>One-key generation</h3>
+        <p>Space rolls a new palette instantly. Locks survive every roll, so you converge on the palette you actually want.</p>
+      </article>
+      <article class="feature">
+        <span class="f-ico" aria-hidden="true">📋</span>
+        <h3>Copy in any format</h3>
+        <p>Click the hex code, or the RGB / HSL line right under it — the exact value lands on your clipboard with a confirmation toast.</p>
+      </article>
+      <article class="feature">
+        <span class="f-ico" aria-hidden="true">🔗</span>
+        <h3>Shareable URL</h3>
+        <p>The palette and harmony mode are encoded after the # in the address bar. Copy the link and the recipient sees the same five colors.</p>
+      </article>
+      <article class="feature">
+        <span class="f-ico" aria-hidden="true">👓</span>
+        <h3>Color blindness preview</h3>
+        <p>Switch between protanopia, deuteranopia, tritanopia and achromatopsia to see how the five swatches may appear.</p>
+      </article>
+      <article class="feature">
+        <span class="f-ico" aria-hidden="true">📊</span>
+        <h3>WCAG contrast matrix</h3>
+        <p>All 25 color pairs scored at once with AAA / AA / AA Large / Fail badges, so text pairings are easy to choose.</p>
+      </article>
+      <article class="feature">
+        <span class="f-ico" aria-hidden="true">📦</span>
+        <h3>CSS &amp; JSON export</h3>
+        <p>Download ready-to-paste CSS custom properties (--cd-color-1 …) or a JSON file with hex, RGB and HSL for every color.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <h2 id="faqTitle">Frequently asked questions</h2>
+      <p>Short answers about how ChromaDeck works and what happens to your colors.</p>
+    </div>
+    <div class="faq">
+      <details><summary>Is ChromaDeck really free?</summary><p>Yes. The palette generator, contrast checker, color blindness simulator and gradient builder are free to use with no account, no trial and no watermark on anything you download. The site is designed to be supported by unobtrusive display advertising.</p></details>
+      <details><summary>Do I need to sign up?</summary><p>No. There is no login, email address or password anywhere on the site. Every color you generate is processed by JavaScript inside your own browser tab.</p></details>
+      <details><summary>How do I generate a new palette?</summary><p>Press the Space bar anywhere on the generator page or click Generate. Pick a harmony mode first — Analogous, Complementary, Triadic, Split-Complementary or Monochrome — to steer how the five colors relate to each other.</p></details>
+      <details><summary>What do the harmony modes do?</summary><p>Analogous picks hues next to each other on the color wheel. Complementary pairs a hue with its opposite. Triadic uses three hues spaced 120° apart. Split-Complementary combines one hue with the two neighbors of its opposite. Monochrome keeps a single hue and varies lightness and saturation.</p></details>
+      <details><summary>What happens when I lock a color?</summary><p>A locked color stays exactly as it is when you generate again. Lock the ones you like and keep pressing Space until the rest of the palette fits them. Lock as many colors as you want — even four.</p></details>
+      <details><summary>How do I share a palette with someone?</summary><p>Click Copy share link. The five colors and the harmony mode are encoded in the part of the URL after the # symbol, for example #p=F2646A-...&amp;m=analogous. Whoever opens the link sees the exact same palette. Nothing is uploaded to a server.</p></details>
+      <details><summary>What does the WCAG contrast matrix show?</summary><p>Every pair of the five colors, with the contrast ratio between them. AAA means 7:1 or higher, AA means 4.5:1 or higher, AA Large (big text and UI shapes) means 3:1 or higher. Ratios follow the WCAG 2.x relative-luminance formula.</p></details>
+      <details><summary>How accurate is the color blindness simulator?</summary><p>It applies published protanopia, deuteranopia and tritanopia matrices, plus a grayscale view for achromatopsia, to the five swatches so you can see roughly how the palette may look. It is an approximation for design checks, not a medical or certified accessibility test.</p></details>
+      <details><summary>Can I use the palettes and gradients commercially?</summary><p>Yes. Color values and CSS code are not something you need permission to use. Use anything you generate here in personal, client or commercial projects without attribution.</p></details>
+      <details><summary>Does ChromaDeck work offline?</summary><p>Yes. Once a page has loaded, everything — generation, contrast math, gradient preview and the 4K PNG export — runs without a network connection.</p></details>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="moreTitle">
+    <div class="section-head">
+      <h2 id="moreTitle">More free ChromaDeck tools</h2>
+    </div>
+    <div class="related-grid">
+      <a class="related-card" href="gradient/index.html">
+        <span class="r-ico" aria-hidden="true">🌈</span>
+        <h3>CSS Gradient Builder</h3>
+        <p>Compose linear, radial and conic gradients with multi-stop editing, 16 presets, live CSS and a 4K PNG download.</p>
+        <span class="r-link">Open the gradient builder →</span>
+      </a>
+      <a class="related-card" href="palettes/index.html">
+        <span class="r-ico" aria-hidden="true">🎨</span>
+        <h3>30 Curated Palettes</h3>
+        <p>Hand-picked five-color schemes for web and brand design. Copy a hex instantly, star your favorites and load any palette here.</p>
+        <span class="r-link">Browse the palette gallery →</span>
+      </a>
+    </div>
+  </section>
+</div>
+
+<!-- AdSense slot placeholder (activate only after approval): <ins class="adsbygoogle" data-ad-client="ca-pub-8891008381559704" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins> — the AdSense script is intentionally not loaded in this static build. -->
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html" aria-label="ChromaDeck home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Chroma<span>Deck</span></span>
+      </a>
+      <p>Free color palette and CSS gradient tools that run entirely in your browser. No accounts, no uploads, no tracking.</p>
+      <div class="footer-badges"><span>🔒 100% local</span><span>⚡ No sign-up</span><span>📴 Works offline</span></div>
+    </div>
+    <div class="footer-col">
+      <h4>Tools</h4>
+      <ul>
+        <li><a href="index.html">Palette Generator</a></li>
+        <li><a href="gradient/index.html">CSS Gradient Builder</a></li>
+        <li><a href="palettes/index.html">Curated Palettes</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about/index.html">About</a></li>
+        <li><a href="privacy/index.html">Privacy Policy</a></li>
+        <li><a href="terms/index.html">Terms of Use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2027 BH Studio · ChromaDeck</span>
+    <span>Made for designers &amp; developers.</span>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Gradient Builder — Linear, Radial &amp; Conic | ChromaDeck</title>
+  <meta name="description" content="Build CSS gradients visually: linear, radial and conic, multi-stop editing, 16 presets, live CSS copy and 4K PNG download. Free, no sign-up, runs offline.">
+  <meta name="keywords" content="css gradient generator, linear gradient, radial gradient, conic gradient, gradient png download, background generator">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://limbyoungheung.github.io/chromadeck/gradient/">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="google-adsense-account" content="ca-pub-8891008381559704">
+  <meta property="og:site_name" content="ChromaDeck">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CSS Gradient Builder — Linear, Radial &amp; Conic | ChromaDeck">
+  <meta property="og:description" content="Build CSS gradients visually: linear, radial and conic, multi-stop editing, 16 presets, live CSS copy and 4K PNG download. Free, no sign-up, runs offline.">
+  <meta property="og:url" content="https://limbyoungheung.github.io/chromadeck/gradient/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="CSS Gradient Builder — Linear, Radial &amp; Conic | ChromaDeck">
+  <meta name="twitter:description" content="Build CSS gradients visually: linear, radial and conic, multi-stop editing, 16 presets, live CSS copy and 4K PNG download. Free, no sign-up, runs offline.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23ff5ca8%27%2F%3E%3Cstop%20offset%3D%27.5%27%20stop-color%3D%27%237c6cff%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%2322d3ee%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2716%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2732%27%20r%3D%2713%27%20fill%3D%27none%27%20stroke%3D%27%23ffffff%27%20stroke-width%3D%276%27%20stroke-dasharray%3D%2722%2014%27%2F%3E%3C%2Fsvg%3E">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>(function(){try{var t=localStorage.getItem('chromadeck-theme');if(t!=='light'&&t!=='dark'){t='dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ChromaDeck CSS Gradient Builder", "url": "https://limbyoungheung.github.io/chromadeck/gradient/", "description": "Build CSS gradients visually: linear, radial and conic, multi-stop editing, 16 presets, live CSS copy and 4K PNG download. Free, no sign-up, runs offline.", "applicationCategory": "DesignApplication", "operatingSystem": "Any (runs in a modern web browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "BH Studio", "url": "https://limbyoungheung.github.io/chromadeck/"}, "inLanguage": "en", "featureList": ["Build linear, radial and conic CSS gradients.", "Adjust the angle from 0 to 360 degrees with a slider.", "Add, recolor, reposition and remove up to eight color stops.", "Load any of 16 one-click gradient presets.", "Copy the live CSS background declaration.", "Download a 3840 x 2160 PNG rendered with the canvas API on your device."]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Palette Generator", "item": "https://limbyoungheung.github.io/chromadeck/"}, {"@type": "ListItem", "position": 2, "name": "CSS Gradient Builder", "item": "https://limbyoungheung.github.io/chromadeck/gradient/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which gradient types can I build?", "acceptedAnswer": {"@type": "Answer", "text": "Linear gradients at any angle, radial gradients centered in the canvas, and conic (angular) gradients that sweep around a center point by a chosen start angle."}}, {"@type": "Question", "name": "How do I add more colors to a gradient?", "acceptedAnswer": {"@type": "Answer", "text": "Click + Add stop to insert another color stop, then pick its color and drag its position slider. You can remove any stop with the × button — a gradient always keeps at least two stops."}}, {"@type": "Question", "name": "Can I download the gradient as an image?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Download 4K PNG button renders the gradient to a 3840 × 2160 PNG with the browser's canvas API, right on your device — no server and no waiting in a queue."}}, {"@type": "Question", "name": "Is the generated CSS ready to paste?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The code panel shows a single background declaration such as linear-gradient(135deg, #0F2027 0%, ...). Copy it into any stylesheet or inline style."}}, {"@type": "Question", "name": "Does the PNG match the CSS preview?", "acceptedAnswer": {"@type": "Answer", "text": "The PNG uses the same colors, stop positions and angle mapping as the CSS specification. Minor differences in color interpolation or dithering are possible between browsers."}}, {"@type": "Question", "name": "How do I get the same gradient as a solid fallback?", "acceptedAnswer": {"@type": "Answer", "text": "For older email clients or browsers without gradients, set background-color to a middle color stop (for example the second stop) right before the background-image gradient declaration."}}]}</script>
+</head>
+<body data-page="gradient">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="ChromaDeck home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">Chroma<span>Deck</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../index.html">Palette</a>
+      <a href="../gradient/index.html" aria-current="page">Gradient</a>
+      <a href="../palettes/index.html">Palettes</a>
+      <a href="../about/index.html" class="nav-opt">About</a>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch color theme" title="Switch color theme">☀️</button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Palette Generator</a><span aria-hidden="true">/</span><span aria-current="page">CSS Gradient Builder</span>
+  </nav>
+
+  <section class="hero" style="padding-top: 18px;">
+    <div class="eyebrow">🌈 Free CSS gradient generator · no sign-up</div>
+    <h1>CSS Gradient Builder — <span class="grad-text">linear, radial &amp; conic</span> in seconds.</h1>
+    <p class="lead">Pick a type, slide the angle, add as many color stops as you need and copy production-ready CSS. Start from 16 one-click presets or roll your own, then download a crisp 3840 × 2160 PNG background — rendered by your browser, never uploaded.</p>
+    <div class="badges">
+      <span class="pill">🔒 100% local — runs in your browser</span>
+      <span class="badge">🎛 Multi-stop editor</span>
+      <span class="badge">📋 Live CSS copy</span>
+      <span class="badge">🖼 4K PNG download</span>
+    </div>
+  </section>
+
+  <section class="app-card gradient-app" aria-label="CSS gradient builder">
+    <div class="grad-layout">
+      <div class="grad-left">
+        <div class="grad-preview" id="gradPreview" role="img" aria-label="Live gradient preview"></div>
+        <div class="code-box">
+          <div class="code-head">
+            <span>CSS</span>
+            <button type="button" id="btnCopyCss" class="btn small">📋 Copy CSS</button>
+          </div>
+          <pre><code id="gradCode">background: linear-gradient(135deg, #0F2027 0%, #2C5364 55%, #00F5D4 100%);</code></pre>
+        </div>
+        <div class="grad-actions">
+          <button type="button" id="btnDownloadPng" class="btn primary">⬇ Download 4K PNG <span class="small-note">3840 × 2160</span></button>
+          <button type="button" id="btnRandomGrad" class="btn">🎲 Random gradient</button>
+        </div>
+      </div>
+
+      <div class="grad-right">
+        <div class="field">
+          <span class="field-label" id="typeLabel">Gradient type</span>
+          <div class="seg wide" id="gradTypeSeg" role="radiogroup" aria-labelledby="typeLabel">
+            <button type="button" role="radio" aria-checked="true" data-type="linear">Linear</button>
+            <button type="button" role="radio" aria-checked="false" data-type="radial">Radial</button>
+            <button type="button" role="radio" aria-checked="false" data-type="conic">Conic</button>
+          </div>
+        </div>
+
+        <div class="field" id="angleField">
+          <label class="field-label" for="gradAngle"><span>Angle</span><span id="gradAngleVal">135°</span></label>
+          <input type="range" id="gradAngle" min="0" max="360" step="1" value="135">
+        </div>
+
+        <div class="field">
+          <div class="field-label-row">
+            <span class="field-label">Color stops</span>
+            <span class="muted" id="stopCount">3 stops</span>
+          </div>
+          <ul class="stop-list" id="stopList"></ul>
+          <button type="button" id="btnAddStop" class="btn small">＋ Add stop</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="presetTitle">
+    <div class="section-head">
+      <h2 id="presetTitle">16 one-click gradient presets</h2>
+      <p>Tap a preset to load it into the builder, then tweak the angle, colors and stops. Linear, radial and conic presets included.</p>
+    </div>
+    <div class="preset-grid" id="presetGrid"></div>
+  </section>
+
+  <section class="section" aria-labelledby="gradHowTitle">
+    <div class="section-head">
+      <h2 id="gradHowTitle">How the gradient builder works</h2>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <span class="step-num">1</span>
+        <h3>Choose a type &amp; angle</h3>
+        <p>Linear and conic gradients use the angle slider (0–360°). Radial gradients spread out from the center of the canvas.</p>
+      </article>
+      <article class="step">
+        <span class="step-num">2</span>
+        <h3>Shape the color stops</h3>
+        <p>Add up to eight stops, pick each color, and slide its position from 0% to 100%. Stop positions are sorted automatically in the CSS.</p>
+      </article>
+      <article class="step">
+        <span class="step-num">3</span>
+        <h3>Copy the CSS or export 4K</h3>
+        <p>Copy the live <code>background:</code> line into any project, or download a 3840 × 2160 PNG rendered on the canvas — only in your browser.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="gradFaqTitle">
+    <div class="section-head">
+      <h2 id="gradFaqTitle">Gradient builder FAQ</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Which gradient types can I build?</summary><p>Linear gradients at any angle, radial gradients centered in the canvas, and conic (angular) gradients that sweep around a center point by a chosen start angle.</p></details>
+      <details><summary>How do I add more colors to a gradient?</summary><p>Click + Add stop to insert another color stop, then pick its color and drag its position slider. You can remove any stop with the × button — a gradient always keeps at least two stops.</p></details>
+      <details><summary>Can I download the gradient as an image?</summary><p>Yes. The Download 4K PNG button renders the gradient to a 3840 × 2160 PNG with the browser's canvas API, right on your device — no server and no waiting in a queue.</p></details>
+      <details><summary>Is the generated CSS ready to paste?</summary><p>Yes. The code panel shows a single background declaration such as linear-gradient(135deg, #0F2027 0%, ...). Copy it into any stylesheet or inline style.</p></details>
+      <details><summary>Does the PNG match the CSS preview?</summary><p>The PNG uses the same colors, stop positions and angle mapping as the CSS specification. Minor differences in color interpolation or dithering are possible between browsers.</p></details>
+      <details><summary>Can I use the gradients commercially?</summary><p>Yes. Gradients and CSS code you build here are yours to use in personal, client or commercial projects without attribution.</p></details>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="gradMoreTitle">
+    <div class="section-head">
+      <h2 id="gradMoreTitle">More free ChromaDeck tools</h2>
+    </div>
+    <div class="related-grid">
+      <a class="related-card" href="../index.html">
+        <span class="r-ico" aria-hidden="true">🎨</span>
+        <h3>Palette Generator</h3>
+        <p>Roll five-color palettes with Space, lock colors, check WCAG contrast and preview color blindness.</p>
+        <span class="r-link">Open the palette generator →</span>
+      </a>
+      <a class="related-card" href="../palettes/index.html">
+        <span class="r-ico" aria-hidden="true">🗂️</span>
+        <h3>30 Curated Palettes</h3>
+        <p>Hand-picked five-color schemes with one-click hex copy and browser favorites.</p>
+        <span class="r-link">Browse the palette gallery →</span>
+      </a>
+    </div>
+  </section>
+</div>
+
+<!-- AdSense slot placeholder (activate only after approval): <ins class="adsbygoogle" data-ad-client="ca-pub-8891008381559704" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins> — the AdSense script is intentionally not loaded in this static build. -->
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="../index.html" aria-label="ChromaDeck home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Chroma<span>Deck</span></span>
+      </a>
+      <p>Free color palette and CSS gradient tools that run entirely in your browser. No accounts, no uploads, no tracking.</p>
+      <div class="footer-badges"><span>🔒 100% local</span><span>⚡ No sign-up</span><span>📴 Works offline</span></div>
+    </div>
+    <div class="footer-col">
+      <h4>Tools</h4>
+      <ul>
+        <li><a href="../index.html">Palette Generator</a></li>
+        <li><a href="../gradient/index.html">CSS Gradient Builder</a></li>
+        <li><a href="../palettes/index.html">Curated Palettes</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="../about/index.html">About</a></li>
+        <li><a href="../privacy/index.html">Privacy Policy</a></li>
+        <li><a href="../terms/index.html">Terms of Use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2027 BH Studio · ChromaDeck</span>
+    <span>Made for designers &amp; developers.</span>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="../assets/data.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
